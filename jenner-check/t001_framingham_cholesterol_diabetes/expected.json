@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-21T08:10:00Z",
+  "_captured_run_id": "r_ec746cb565e14047806a8bf9d6005232",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: Wrote hca202.frmgham (24 rows, 10 columns).",
+    "NOTE: Wrote frmg7 (8 rows, 14 columns).",
+    "NOTE: PROC LOGISTIC completed. Results written to: ./ods_output/logistic_results.spec.json"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": [
+      "Variable randid already exists on file WORK.FRMG4.",
+      "Variable randid already exists on file WORK.FRMG6."
+    ]
+  }
+}

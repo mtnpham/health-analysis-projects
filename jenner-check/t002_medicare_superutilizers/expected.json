@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-21T08:20:00Z",
+  "_captured_run_id": "r_3f860f926a4b4e459fb1c26567e965bc",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: Wrote CMS.INPATIENT_ELX_GRP (20 rows, 2 columns).",
+    "NOTE: Table superusers created.",
+    "NOTE: Table TOP_5 created."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": [
+      "Variable desynpuf_id already exists on file WORK.TOP_5."
+    ]
+  }
+}

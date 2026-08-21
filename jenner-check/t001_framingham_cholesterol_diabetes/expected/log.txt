@@ -1,0 +1,126 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA hca202.frmgham
+
+NOTE: Processing inline DATALINES (24 lines)
+
+NOTE: Read 24 rows from DATALINES.
+NOTE: Wrote hca202.frmgham (24 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA baseline
+
+
+NOTE: Read 24 rows from hca202.frmgham.
+NOTE: Wrote baseline (24 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA frmg2
+
+
+NOTE: Read 24 rows from baseline.
+NOTE: Wrote frmg2 (24 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA frmg8
+
+
+NOTE: Read 24 rows from baseline.
+NOTE: Wrote frmg8 (24 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA frmg8
+
+
+NOTE: Read 24 rows from frmg8.
+NOTE: Wrote frmg8 (24 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA frmg3
+
+
+NOTE: Read 24 rows from frmg2.
+NOTE: Wrote frmg3 (8 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+WARNING: Variable randid already exists on file WORK.FRMG4.
+NOTE: Table frmg4 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SORT data=frmg4
+
+NOTE: Read 24 rows from frmg4.
+NOTE: Wrote frmg4 (24 rows, 11 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA frmg5
+
+
+NOTE: Read 24 rows from frmg4.
+NOTE: Wrote frmg5 (8 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+WARNING: Variable randid already exists on file WORK.FRMG6.
+NOTE: Table frmg6 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SORT data=frmg6
+
+NOTE: Read 24 rows from frmg6.
+NOTE: Wrote frmg6 (24 rows, 13 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA frmg6
+
+
+NOTE: Read 24 rows from frmg6.
+NOTE: Wrote frmg6 (24 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=frmg6
+
+NOTE: Read 24 rows from frmg6.
+NOTE: Wrote frmg6 (24 rows, 11 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA frmg6
+
+
+NOTE: Read 24 rows from frmg6.
+NOTE: Wrote frmg6 (24 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=frmg6
+
+NOTE: Read 24 rows from frmg6.
+NOTE: Wrote frmg6 (24 rows, 14 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA frmg7
+
+
+NOTE: Read 24 rows from frmg6.
+NOTE: Wrote frmg7 (8 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CORR data=baseline
+
+NOTE: PROC CORR data=frmg7
+
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC LOGISTIC data=frmg7
+
+NOTE: Using Python statsmodels.api.Logit version 0.14.6
+NOTE: PROC LOGISTIC completed. Results written to: ./ods_output/logistic_results.spec.json
+NOTE: PROC LOGISTIC data=frmg8
+
+NOTE: Using Python statsmodels.api.Logit version 0.14.6
+NOTE: PROC LOGISTIC completed. Results written to: ./ods_output/logistic_results.spec.json
