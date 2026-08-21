@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_framingham_cholesterol_diabetes",
+  "source_file": "FraminghamStudy_Analysis.sas",
+  "source_blob_sha": "46c2a86bb5cebb50ee87878ec11628803f3e24ce",
+  "source_commit": "1cb09bc9af07455018681596362f5d7d2186dbb7",
+  "notes": "Full cholesterol/diabetes exposure-outcome pipeline (data cleaning, TIMECHOL/TIMEDIAB survival-style censoring via retain+first./last., PROC SQL full joins, PROC CORR, PROC FREQ with CMH, two PROC LOGISTIC models). Original reads hca202in.frmgham from a private course libname; substituted with a small 8-subject x 3-exam mock frmgham dataset (autoexec.sas) matching the columns the script reads. Also fixed a curly-quote title string (line 152 of the original) to straight quotes. All transformation/analysis logic is unmodified from the source. exit_code=1 with status=ok is expected here (not a bug) -- SAS's own documented SYSCC/return-code semantics map a WARNING-only run (no ERRORs) to a nonzero exit code; the WARNING is PROC SQL's standard 'variable already exists' note from a full join select * on the same key, present in the original script's own join pattern."
+}

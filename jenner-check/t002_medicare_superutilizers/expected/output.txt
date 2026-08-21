@@ -1,0 +1,72 @@
+                                                   The FREQ Procedure
+
+                                       Cumulative    Cumulative
+TOTAL_AMT    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------
+1000                 1     12.50            1        12.50
+2000                 1     12.50            2        25.00
+4000                 1     12.50            3        37.50
+7500                 1     12.50            4        50.00
+12300                1     12.50            5        62.50
+15500                1     12.50            6        75.00
+20000                1     12.50            7        87.50
+21000                1     12.50            8       100.00
+                                                The UNIVARIATE Procedure
+                                                  Variable:  TOTAL_AMT
+
+                                                        Moments
+
+N                                  8    Sum Weights                        8
+Mean                    10412.500000    Sum Observations        83300.000000
+Std Deviation            7950.101078    Variance              63204107.142857
+Skewness                    0.185310    Kurtosis                   -1.782980
+Uncorrected SS        1309790000.000000    Corrected SS          442428750.000000
+Coeff Variation            76.351511    Std Error Mean           2810.785192
+
+              Basic Statistical Measures              
+
+Location                Variability                   
+--------  ------------  -------------  ---------------
+Mean      10412.500000  Std Deviation      7950.101078
+Median     9900.000000  Variance       63204107.142857
+Mode                 .  Range             20000.000000
+
+Quantiles (Definition 5)
+
+Quantile        Estimate
+----------  ------------
+0% Min       1000.000000
+1%           1000.000000
+5%           1000.000000
+10%          1000.000000
+25% Q1       3000.000000
+50% Median   9900.000000
+75% Q3      17750.000000
+90%         21000.000000
+95%         21000.000000
+99%         21000.000000
+100% Max    21000.000000
+
+             Extreme Observations             
+
+        Lowest                 Highest
+       Value       Obs         Value       Obs
+------------  --------  ------------  --------
+ 1000.000000         8   7500.000000         5
+ 2000.000000         7  12300.000000         4
+ 4000.000000         6  15500.000000         3
+ 7500.000000         5  20000.000000         2
+12300.000000         4  21000.000000         1
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  3.704481    Pr > |t|    0.0076
+                                    Sign           M         4    Pr >= |M|   0.0078
+                                    Signed Rank    S        18    Pr >= |S|   0.0078
+
+CNT_REC
+-------
+      4
